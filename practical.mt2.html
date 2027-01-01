@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Available Courses</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            width: 900px;
+            margin: auto;
+            background: white;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .header {
+            background-color: #4b3b6b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .courses {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+        }
+        .card {
+            flex: 1;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            text-align: center;
+            padding: 10px;
+            background-color: #fafafa;
+        }
+        .card img {
+            width: 100%;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .card h3 {
+            background-color: #d6eaf8;
+            padding: 8px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .card p {
+            margin: 6px 0;
+            color: #333;
+        }
+        .desc {
+            font-size: 13px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 8px;
+        }
+        button {
+            background-color: #6c5b8a;
+            color: white;
+            border: none;
+            width: 90%;
+            padding: 10px;
+            border-radius: 20px;
+            font-size: 15px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #4b3b6b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">🎓 | Available Courses</div>
+
+    <div class="courses">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=400" alt="Web Development">
+            <h3>Web Development</h3>
+            <p>🕒 3 Months</p>
+            <p>₹ 2,999</p>
+            <p class="desc">Learn HTML, CSS and more<br>to build amazing websites.</p>
+            <button>Enroll Now</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400" alt="Data Science">
+            <h3>Data Science</h3>
+            <p>🕒 4 Months</p>
+            <p>₹ 3,499</p>
+            <p class="desc">Explore data and<br>build smart solutions.</p>
+            <button>Enroll Now</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400" alt="Java Programming">
+            <h3 style="background-color:#d5f5e3;">Java Programming</h3>
+            <p>🕒 3 Months</p>
+            <p>₹ 2,499</p>
+            <p class="desc">Start your journey<br>with Java programming.</p>
+            <button>Enroll Now</button>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

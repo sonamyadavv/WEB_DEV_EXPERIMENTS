@@ -1,0 +1,61 @@
+/* Main outer box */
+.container {
+    border: 2px solid #333;
+    padding: 10px;
+    width: 90%;
+    margin: 20px auto;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* 1. Block display for full-width header */
+header {
+    display: block;
+    background-color: #d9d9d9;
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+/* 2. Inline display for text styling within a line */
+.highlight {
+    display: inline;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* 3. Inline-block display for first horizontal menu */
+.nav-inline-block {
+    margin-bottom: 10px;
+}
+
+.nav-inline-block a {
+    display: inline-block;
+    background-color: #a9cce3; /* Light blue */
+    color: #000;
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-right: 4px;
+    font-size: 14px;
+}
+
+/* 4. Float property for second horizontal menu */
+.nav-float a {
+    float: left;
+    background-color: #a9dfbf; /* Light green */
+    color: #000;
+    text-decoration: none;
+    padding: 6px 12px;
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+/* Hover effect for links */
+nav a:hover {
+    opacity: 0.8;
+}
+
+/* 5. Clear property to prevent layout collapse/overlap */
+.clear {
+    clear: both;
+}
